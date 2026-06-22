@@ -1,0 +1,28 @@
+{
+  "n_answers": 4,
+  "lexical_grounding": 0.5323916187401204,
+  "embedding_grounding_max": 0.7964427322149277,
+  "embedding_grounding_mean": 0.6909977197647095,
+  "per_answer": [
+    {
+      "lexical_grounding": 0.35294117647058826,
+      "embedding_grounding_max": 0.7468125820159912,
+      "embedding_grounding_mean": 0.6524888277053833
+    },
+    {
+      "lexical_grounding": 0.6415094339622641,
+      "embedding_grounding_max": 0.8634605407714844,
+      "embedding_grounding_mean": 0.7309176325798035
+    },
+    {
+      "lexical_grounding": 0.6078431372549019,
+      "embedding_grounding_max": 0.7946487069129944,
+      "embedding_grounding_mean": 0.7259175181388855
+    },
+    {
+      "lexical_grounding": 0.5272727272727272,
+      "embedding_grounding_max": 0.7808490991592407,
+      "embedding_grounding_mean": 0.6546669006347656
+    }
+  ]
+}

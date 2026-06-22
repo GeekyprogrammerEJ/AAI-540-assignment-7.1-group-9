@@ -1,0 +1,13 @@
+# The lexical baseline + metrics need only the Python stdlib.
+# Tests:
+pytest>=7.0
+numpy>=1.23
+
+# Semantic retriever (--retriever faiss):
+faiss-cpu>=1.7.0
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# Answer grounding with generation (--with-generation):
+transformers>=4.40.0
+accelerate>=0.26.0

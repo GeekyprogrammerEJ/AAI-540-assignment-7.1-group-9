@@ -80,10 +80,16 @@ retrieved context) — confirming answers stay anchored to retrieved scripture.
 ```
 .
 ├── mlops/               SageMaker MLOps notebooks (EDA + Phases 2-6) + sample batch outputs
+├── eval/                retrieval + grounding evaluation harness, gold set, and reports
 ├── docs/                ML design document (PDF), video script, setup plan, screenshot guide
 ├── .gitignore
 └── README.md
 ```
+
+The `eval/` harness scores retrieval (Precision/Recall/MRR/nDCG over a 25-question gold set)
+and answer grounding. Run the dense system with
+`python eval/run_eval.py --repo <FinalMLProject> --retriever faiss`; a pure-Python BM25
+`--retriever lexical` baseline needs no heavy deps. Reports land in `eval/reports/`.
 
 > Data and large model artifacts (`*.faiss`, `*.pkl`, `model.tar.gz`) are stored in **S3**,
 > not committed to git (see the design document for S3 paths).
